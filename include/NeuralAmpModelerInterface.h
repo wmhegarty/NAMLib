@@ -43,6 +43,12 @@ public:
      * @return latency in number of samples
      */
     virtual uint32_t get_latency() = 0;
+
+    /**
+     * @brief Check if this model is using GPU processing
+     * @return true if GPU processing is active
+     */
+    virtual bool is_gpu() const { return true; }
 };
 
 #endif // GPU_NEURAL_AMP_MODELER_INTERFACE_H

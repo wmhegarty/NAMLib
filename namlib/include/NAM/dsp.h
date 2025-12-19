@@ -84,6 +84,8 @@ public:
         mOutputLevel.haveLevel = true;
         mOutputLevel.level = outputLevel;
     };
+    // Check if this model is using GPU processing
+    virtual bool IsGPU() const { return false; }
 
 protected:
     bool mHasLoudness = false;

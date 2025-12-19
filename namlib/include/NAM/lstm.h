@@ -58,6 +58,7 @@ protected:
     int PrewarmSamples() override;
 
 public:
+    bool IsGPU() const override { return true; }
     /**
      * @brief Constructor; set up the CPU data structures
      */
