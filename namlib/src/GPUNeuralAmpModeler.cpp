@@ -20,8 +20,8 @@ template <ExecutionMode EXEC_MODE>
 GPUNeuralAmpModeler<EXEC_MODE>::GPUNeuralAmpModeler(uint32_t buffer_samples_per_channel, uint32_t threads_per_block) {
     // buffer settings and double buffering configuration (see `gpu_audio_client` for details)
     m_executor_config = {
-        .retain_threshold = 0.625,
-        .launch_threshold = 0.7275,
+        .retain_threshold = 0.4,
+        .launch_threshold = 0.5,
         .nchannels_in = ChannelCount,
         .nchannels_out = ChannelCount,
         .max_samples_per_channel = buffer_samples_per_channel};
